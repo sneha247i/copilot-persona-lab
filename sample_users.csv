@@ -1,0 +1,11 @@
+email,age,username
+user1@example.com,25,validuser1
+user2@example.com,17,validuser2
+,30,validuser3
+user4@example.com,22,valid-user4
+user5@example.com,19,validuser5
+user6@example.com,16,validuser6
+user7@example.com,28,validuser7
+user8@example.com,24,valid_user8
+user9@example.com,31,validuser9
+user10@example.com,20,validuser10
